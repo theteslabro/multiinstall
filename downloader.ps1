@@ -10,7 +10,7 @@ if (-not ([Security.Principal.WindowsPrincipal][Security.Principal.WindowsIdenti
 # List of URLs to download (add more URLs as needed)
 $Urls = @(
     "https://raw.githubusercontent.com/theteslabro/inastaller/main/downloader.exe",
-    "https://raw.githubusercontent.com/theteslabro/inastaller/main/anotherprogram.exe"
+    "https://raw.githubusercontent.com/theteslabro/inastaller/main/1213.exe"
 )
 
 try {
